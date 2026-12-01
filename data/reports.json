@@ -1,6 +1,75 @@
 {
- "updated": "2026-11-30T08:32:58.294Z",
+ "updated": "2026-12-01T16:05:15.859Z",
  "items": [
+  {
+   "title": "Capt. Sergio’s Corner. The Christmas Gift That Hooked Me for Life By: Capt. Sergio Atanes",
+   "url": "https://coastalanglermag.com/capt-sergios-corner-the-christmas-gift-that-hooked-me-for-life-by-capt-sergio-atanes/",
+   "date": "2026-12-01T09:00:15.000Z",
+   "summary": "In December 1952, I was five years old when my Uncle Manuel, then nineteen, arrived from Cuba to live with …",
+   "source": "Coastal Angler · Tampa Bay",
+   "area": "Tampa Bay",
+   "mentions": {
+    "fish": [],
+    "at": []
+   }
+  },
+  {
+   "title": "Two Great Questions—Many Great Answers By: Capt. TJ Shea",
+   "url": "https://coastalanglermag.com/two-great-questions-many-great-answers-by-capt-tj-shea/",
+   "date": "2026-12-01T08:55:41.000Z",
+   "summary": "What did you use to catch that monster, and will it work for me? These are the two most frequently …",
+   "source": "Coastal Angler · Tampa Bay",
+   "area": "Tampa Bay",
+   "mentions": {
+    "fish": [],
+    "at": []
+   }
+  },
+  {
+   "title": "New Port Richey Report. All I want for Xmas is a Gator Trout! By: Capt. Bill Rutherford",
+   "url": "https://coastalanglermag.com/new-port-richey-report-all-i-want-for-xmas-is-a-gator-trout-by-capt-bill-rutherford/",
+   "date": "2026-12-01T08:50:57.000Z",
+   "summary": "Well, it looks like Mother Nature forgot to turn the thermostat down this year! December is upon us, and the …",
+   "source": "Coastal Angler · Tampa Bay",
+   "area": "Tampa Bay",
+   "mentions": {
+    "fish": [
+     "trout"
+    ],
+    "at": [
+     {
+      "species": "trout",
+      "place": "New Port Richey",
+      "lat": 28.25,
+      "lng": -82.73
+     }
+    ]
+   }
+  },
+  {
+   "title": "December Fishing in Tampa Bay: Navigating the Winter Transition By: Capt. George Hastick",
+   "url": "https://coastalanglermag.com/december-fishing-in-tampa-bay-navigating-the-winter-transition-by-capt-george-hastick/",
+   "date": "2026-12-01T08:45:40.000Z",
+   "summary": "December is one of the most exciting and rewarding months to fish in Tampa Bay. As the first true cold …",
+   "source": "Coastal Angler · Tampa Bay",
+   "area": "Tampa Bay",
+   "mentions": {
+    "fish": [],
+    "at": []
+   }
+  },
+  {
+   "title": "Species Spotlight: Pileated Woodpecker By: Capt. Wes Tallyn",
+   "url": "https://coastalanglermag.com/species-spotlight-pileated-woodpecker-by-capt-wes-tallyn/",
+   "date": "2026-12-01T08:40:38.000Z",
+   "summary": "The largest woodpecker species in North America is the Pileated Woodpecker. Its size alone sets it apart from other woodpecker …",
+   "source": "Coastal Angler · Tampa Bay",
+   "area": "Tampa Bay",
+   "mentions": {
+    "fish": [],
+    "at": []
+   }
+  },
   {
    "title": "Black Friday at Hubbard's Marina",
    "url": "https://www.fox13news.com/video/fmc-qqo4fgswxa50n891",
@@ -64,60 +133,6 @@
    }
   },
   {
-   "title": "A Lesson Learned: A.I. By: Capt. TJ Shea",
-   "url": "https://coastalanglermag.com/a-lesson-learned-a-i-by-capt-tj-shea/",
-   "date": "2026-11-01T08:50:35.000Z",
-   "summary": "All the talk these days is about AI and the dangers that come with it. Rightfully so. But I never …",
-   "source": "Coastal Angler · Tampa Bay",
-   "area": "Tampa Bay",
-   "mentions": {
-    "fish": [],
-    "at": []
-   }
-  },
-  {
-   "title": "New Port Richey Report By: Capt. Bill Rutherford",
-   "url": "https://coastalanglermag.com/new-port-richey-report-by-capt-bill-rutherford-18/",
-   "date": "2026-11-01T08:45:46.000Z",
-   "summary": "Cooler Weather, Hotter Fishing! Well, it looks like Mother Nature finally remembered what November is supposed to look like on …",
-   "source": "Coastal Angler · Tampa Bay",
-   "area": "Tampa Bay",
-   "mentions": {
-    "fish": [],
-    "at": []
-   }
-  },
-  {
-   "title": "Capt. Sergio’s Corner By: Capt. Sergio Atanes",
-   "url": "https://coastalanglermag.com/capt-sergios-corner-by-capt-sergio-atanes-51/",
-   "date": "2026-11-01T08:40:03.000Z",
-   "summary": "Flounder–The Overlooked Fish Tampa Bay offers anglers a wide variety of species, including redfish, snook, trout, and cobia. As a …",
-   "source": "Coastal Angler · Tampa Bay",
-   "area": "Tampa Bay",
-   "mentions": {
-    "fish": [
-     "snook",
-     "redfish",
-     "trout",
-     "flounder",
-     "cobia"
-    ],
-    "at": []
-   }
-  },
-  {
-   "title": "Florida’s Night Herons By: Wes Tallyn",
-   "url": "https://coastalanglermag.com/floridas-night-herons-by-wes-tallyn/",
-   "date": "2026-11-01T08:35:33.000Z",
-   "summary": "There are two species of herons that are nocturnal in Florida and are not as often seen as the other …",
-   "source": "Coastal Angler · Tampa Bay",
-   "area": "Tampa Bay",
-   "mentions": {
-    "fish": [],
-    "at": []
-   }
-  },
-  {
    "title": "Waiting out the winds",
    "url": "https://www.fox13news.com/video/fmc-yn3nm5cupqbdhiv4",
    "date": "2026-10-30T17:27:25.000Z",
@@ -146,12 +161,12 @@
   {
    "source": "Coastal Angler · Tampa Bay",
    "ok": true,
-   "count": 5
+   "count": 10
   },
   {
    "source": "FOX 13 Friday report",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "Hubbard's Marina",
