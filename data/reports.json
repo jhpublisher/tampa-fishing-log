@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-01T16:05:15.859Z",
+ "updated": "2026-12-04T20:49:57.798Z",
  "items": [
+  {
+   "title": "Colder water brings action",
+   "url": "https://www.fox13news.com/video/fmc-pae7k70dpzokoql1",
+   "date": "2026-12-04T15:22:26.000Z",
+   "summary": "Captain Dylan Hubbard of Hubbard’s Marina says cold fronts are churning up the water and triggering a major transition right now.",
+   "source": "FOX 13 Friday report",
+   "area": "Tampa Bay",
+   "mentions": {
+    "fish": [],
+    "at": []
+   }
+  },
   {
    "title": "Capt. Sergio’s Corner. The Christmas Gift That Hooked Me for Life By: Capt. Sergio Atanes",
    "url": "https://coastalanglermag.com/capt-sergios-corner-the-christmas-gift-that-hooked-me-for-life-by-capt-sergio-atanes/",
@@ -143,18 +155,6 @@
     "fish": [],
     "at": []
    }
-  },
-  {
-   "title": "Windy weekend for fishing",
-   "url": "https://www.fox13news.com/video/fmc-i0yrx14ymqg7lvrr",
-   "date": "2026-10-23T12:52:38.000Z",
-   "summary": "Captain Dylan Hubbard with Hubbard’s Marina says water temperatures have dropped like a rock and stirred up conditions will move around the fish.",
-   "source": "FOX 13 Friday report",
-   "area": "Tampa Bay",
-   "mentions": {
-    "fish": [],
-    "at": []
-   }
   }
  ],
  "sources": [
@@ -166,7 +166,7 @@
   {
    "source": "FOX 13 Friday report",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "source": "Hubbard's Marina",
