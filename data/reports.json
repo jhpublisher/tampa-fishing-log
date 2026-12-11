@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T20:49:57.798Z",
+ "updated": "2026-12-11T23:30:08.091Z",
  "items": [
+  {
+   "title": "Difficult conditions incoming",
+   "url": "https://www.fox13news.com/video/fmc-781dgxn8nu497oaj",
+   "date": "2026-12-11T15:26:10.000Z",
+   "summary": "Captain Dylan Hubbard of Hubbard’s Marina says disturbed weather, fluctuating barometer and slowing tides will cause things to get a bit tougher over the…",
+   "source": "FOX 13 Friday report",
+   "area": "Tampa Bay",
+   "mentions": {
+    "fish": [],
+    "at": []
+   }
+  },
   {
    "title": "Colder water brings action",
    "url": "https://www.fox13news.com/video/fmc-pae7k70dpzokoql1",
@@ -141,18 +153,6 @@
     "fish": [
      "redfish"
     ],
-    "at": []
-   }
-  },
-  {
-   "title": "Waiting out the winds",
-   "url": "https://www.fox13news.com/video/fmc-yn3nm5cupqbdhiv4",
-   "date": "2026-10-30T17:27:25.000Z",
-   "summary": "Captain Dylan Hubbard of Hubbard’s Marina says relentless winds have kept boats close to shore, making it difficult to venture into deeper waters or make…",
-   "source": "FOX 13 Friday report",
-   "area": "Tampa Bay",
-   "mentions": {
-    "fish": [],
     "at": []
    }
   }
