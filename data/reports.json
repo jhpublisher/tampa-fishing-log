@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-18T17:43:18.416Z",
+ "updated": "2026-12-19T21:18:02.409Z",
  "items": [
+  {
+   "title": "Hubbard’s Marina Fishing Report 12-19-26",
+   "url": "https://www.hubbardsmarina.com/hubbards-marina-fishing-report-12-19-26/",
+   "date": "2026-12-19T18:07:16.000Z",
+   "summary": "Inshore Fishing Report Sheepshead have been king of the inshore report at least around the pass. We are seeing ahuge resurgence of the sheepies around the…",
+   "source": "Hubbard's Marina",
+   "area": "John's Pass",
+   "mentions": {
+    "fish": [
+     "sheepshead",
+     "blackdrum",
+     "flounder",
+     "snook",
+     "redfish",
+     "trout",
+     "tarpon",
+     "pompano",
+     "hogfish",
+     "mangrove",
+     "redgrouper",
+     "king",
+     "gag"
+    ],
+    "at": []
+   }
+  },
   {
    "title": "Treacherous weather for anglers",
    "url": "https://www.fox13news.com/video/fmc-puptfmd9e0mz59ia",
@@ -171,7 +197,7 @@
   {
    "source": "Hubbard's Marina",
    "ok": true,
-   "count": 0
+   "count": 1
   }
  ]
 }
